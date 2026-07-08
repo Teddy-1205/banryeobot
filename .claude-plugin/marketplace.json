@@ -1,0 +1,11 @@
+{
+  "name": "banryeobot",
+  "owner": { "name": "likeit studio", "url": "https://www.instagram.com/candle_likeit" },
+  "plugins": [
+    {
+      "name": "banryeobot-coach",
+      "source": "./plugins/banryeobot-coach",
+      "description": "반려봇 코치 — 뭘 자동화할지 같이 찾아주는 치즈 🧀"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "banryeobot-coach",
+  "version": "1.0.0",
+  "description": "반려봇 코치 — 클로드 코드로 뭘 자동화할지 옆에서 같이 찾아주는 치즈. '내 새끼 반려봇 분양받기' 가이드 손님용.",
+  "author": { "name": "likeit studio", "url": "https://www.instagram.com/candle_likeit" }
+}
